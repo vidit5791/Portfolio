@@ -51,7 +51,7 @@ const articles = [
   { t: "You Don’t Need to Learn Every New Tech Trend (Here’s What to Do Instead)", d: "Oct 4, 2026", u: "https://medium.com/@vidit1727/you-dont-need-to-learn-every-new-tech-trend-here-s-what-to-do-instead-a09e4bb2798d" },
 ];
 const S = {
-  github: "https://github.com/Vidzzzzz17",
+  github: "https://github.com/vidit5791",
   x: "https://x.com/vidit1727",
   linkedin: "https://www.linkedin.com/in/vidit-sharma-914202380/",
   youtube: "https://www.youtube.com/channel/UCArPB2BlwPGY2ZioGhv0SOg",
@@ -316,7 +316,7 @@ function PortfolioContent({ page, sent, setSent }: { page: PortfolioPage; sent: 
             <h1 className="mt-5 flex items-center gap-3 font-mono text-5xl tracking-tight sm:text-[56px]">
               Vidit Sharma <BadgeCheck className="size-8 fill-verified text-background" />
             </h1>
-            <p className="mt-6 text-xl text-muted-foreground">Building thoughtful digital products.</p>
+            <p className="mt-6 text-xl text-muted-foreground">Building Substrate, an AI product studio, and Kernel, an AI assistant.</p>
           </div>
         </div>
       </div>
@@ -366,7 +366,7 @@ function PortfolioContent({ page, sent, setSent }: { page: PortfolioPage; sent: 
           <div>
             <div className="mb-4 flex flex-wrap justify-between gap-2">
               <span className="text-xl font-medium">{gh ? `${gh.total.toLocaleString()} contributions in the last year` : "GitHub activity unavailable right now"}</span>
-              <Ext href={S.github} className="font-mono text-muted-foreground hover:text-foreground">GitHub @Vidzzzzz17 ↗</Ext>
+              <Ext href={S.github} className="font-mono text-muted-foreground hover:text-foreground">GitHub @vidit5791 ↗</Ext>
             </div>
             {gh && <div className="rounded-xl border border-border bg-card p-5"><Heatmap days={gh.days} /></div>}
             {gh && gh.badges.length > 0 && <div className="mt-4 rounded-xl border border-border bg-card p-5">
